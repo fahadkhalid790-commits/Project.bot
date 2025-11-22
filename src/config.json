@@ -1,0 +1,18 @@
+{
+  "bot_username": "YOUR_BOT_NAME",
+  "api_key": "YOUR_MANIFOLD_API_KEY_HERE",
+  "creator_username": "MikhailTal",
+  "run_interval_seconds": 300,
+  "max_bet_size": 20.0,
+  "per_market_max_bet": 50.0,
+  "paper_trading": true,
+  "strategy": {
+    "expected_probability": 0.5,
+    "edge_threshold": 0.15,
+    "max_bet_size": 20.0
+  },
+  "logging": {
+    "log_file": "logs/bot.log",
+    "level": "INFO"
+  }
+}

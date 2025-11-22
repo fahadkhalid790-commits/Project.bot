@@ -1,0 +1,198 @@
+2025-11-22 21:41:33 [INFO] __main__ - Initialized bot with creator_username=MikhailTal, run_interval_seconds=300, strategies=['probability_deviation']
+2025-11-22 21:41:33 [INFO] __main__ - Starting main loop; polling every 300.0 seconds
+2025-11-22 21:41:34 [ERROR] __main__ - Top-level ManifoldAPIError in main loop: Error validating request.
+2025-11-22 21:41:34 [INFO] __main__ - Main loop cycle complete; sleeping for 299.02 seconds
+2025-11-22 21:42:00 [INFO] __main__ - Received KeyboardInterrupt; shutting down bot gracefully.
+2025-11-22 21:59:20 [ERROR] __main__ - API key in config.json (field 'api_key') is missing or invalid. Please set a valid Manifold API key before running the bot.
+2025-11-22 21:59:20 [ERROR] __main__ - Configuration error during initialization: Invalid or missing API key in config.json
+2025-11-22 21:59:46 [WARNING] __main__ - API key is missing or placeholder, but paper_trading=True. Proceeding without authenticated endpoints; no real trades will be sent.
+2025-11-22 21:59:47 [INFO] __main__ - Initialized bot with creator_username=MikhailTal (userId=MFFXxDFFEcQmeX9fwDdxsX9XVIS2), run_interval_seconds=300, strategies=['probability_deviation']
+2025-11-22 21:59:47 [INFO] __main__ - Starting main loop; polling every 300.0 seconds (paper_trading=True) for creator MikhailTal (userId=MFFXxDFFEcQmeX9fwDdxsX9XVIS2)
+2025-11-22 21:59:48 [INFO] __main__ - Fetched 63 active markets for creator MikhailTal
+2025-11-22 21:59:48 [INFO] __main__ - HOLD: market_id=sISgEEphgN reason=Market prob 0.500 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 21:59:48 [INFO] __main__ - HOLD: market_id=pRn0z5tSIE reason=Market prob 0.620 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 21:59:48 [INFO] __main__ - HOLD: market_id=EcQQEQ88l2 reason=Market prob 0.539 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 21:59:48 [INFO] __main__ - HOLD: market_id=h88OcI6l20 reason=Market prob 0.500 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 21:59:48 [INFO] __main__ - HOLD: market_id=5pz2EtShdL reason=Market prob 0.524 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 21:59:48 [INFO] __main__ - HOLD: market_id=yE0uNPyQRy reason=Market prob 0.474 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 21:59:48 [INFO] __main__ - HOLD: market_id=q5EpSlLSZ0 reason=Market prob 0.524 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 21:59:48 [INFO] __main__ - HOLD: market_id=dyPRStQ5uO reason=Market prob 0.458 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 21:59:48 [INFO] __main__ - HOLD: market_id=90tcyC2Pql reason=Market prob 0.541 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 21:59:48 [INFO] __main__ - HOLD: market_id=hRnEAU0A2z reason=Market prob 0.524 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 21:59:48 [INFO] __main__ - HOLD: market_id=IzyhN0qdyd reason=Market prob 0.470 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 21:59:48 [INFO] __main__ - HOLD: market_id=RZ2dS0QQht reason=Market prob 0.639 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 21:59:48 [INFO] __main__ - HOLD: market_id=9QspLsldZO reason=Market prob 0.426 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 21:59:48 [INFO] __main__ - HOLD: market_id=26c95sULuA reason=Market prob 0.566 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 21:59:48 [INFO] __main__ - HOLD: market_id=gScLcIpP29 reason=Market prob 0.570 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 21:59:48 [INFO] __main__ - HOLD: market_id=5ItyEShSUN reason=Market prob 0.569 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 21:59:48 [INFO] __main__ - HOLD: market_id=QgquQC8pud reason=Market prob 0.610 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 21:59:48 [INFO] __main__ - HOLD: market_id=SQE9q8ILQ2 reason=Market prob 0.452 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 21:59:48 [INFO] __main__ - PAPER TRADE: market_id=p6gPR6NS2Q action=BUY YES outcome=YES amount=20.00 reason=Market prob 0.300 is 0.200 below expected 0.500; buying YES
+2025-11-22 21:59:48 [INFO] __main__ - HOLD: market_id=Z5NdL9cp6A reason=Market prob 0.428 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 21:59:48 [INFO] __main__ - PAPER TRADE: market_id=s0COU0gZC0 action=BUY NO outcome=NO amount=20.00 reason=Market prob 0.875 is 0.375 above expected 0.500; buying NO
+2025-11-22 21:59:48 [INFO] __main__ - PAPER TRADE: market_id=258RhQ5ph8 action=BUY NO outcome=NO amount=20.00 reason=Market prob 0.688 is 0.188 above expected 0.500; buying NO
+2025-11-22 21:59:48 [INFO] __main__ - PAPER TRADE: market_id=s9ZhNlPqc8 action=BUY NO outcome=NO amount=20.00 reason=Market prob 0.698 is 0.198 above expected 0.500; buying NO
+2025-11-22 21:59:48 [INFO] __main__ - HOLD: market_id=QcnAsplpAz reason=Market prob 0.368 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 21:59:48 [INFO] __main__ - PAPER TRADE: market_id=66lL9EPn90 action=BUY YES outcome=YES amount=20.00 reason=Market prob 0.349 is 0.151 below expected 0.500; buying YES
+2025-11-22 21:59:48 [INFO] __main__ - HOLD: market_id=zEqy2lAyhE reason=Market prob 0.366 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 21:59:48 [INFO] __main__ - PAPER TRADE: market_id=us5Upzh8qQ action=BUY YES outcome=YES amount=20.00 reason=Market prob 0.226 is 0.274 below expected 0.500; buying YES
+2025-11-22 21:59:48 [INFO] __main__ - HOLD: market_id=N8Iz5uSClR reason=Market prob 0.516 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 21:59:48 [INFO] __main__ - HOLD: market_id=uL0uNt25dC reason=Market prob 0.484 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 21:59:48 [INFO] __main__ - HOLD: market_id=Lz0hnO2lys reason=Market prob 0.457 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 21:59:48 [INFO] __main__ - HOLD: market_id=O6AR0dqQIA reason=Market prob 0.558 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 21:59:48 [INFO] __main__ - HOLD: market_id=0g5d96tQu6 reason=Market prob 0.559 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 21:59:48 [INFO] __main__ - HOLD: market_id=y9CAgsdyLy reason=Market prob 0.402 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 21:59:48 [INFO] __main__ - HOLD: market_id=s2tNI25dgl reason=Market prob 0.574 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 21:59:48 [INFO] __main__ - PAPER TRADE: market_id=LCAnCCZ8y9 action=BUY NO outcome=NO amount=20.00 reason=Market prob 0.652 is 0.152 above expected 0.500; buying NO
+2025-11-22 21:59:48 [INFO] __main__ - HOLD: market_id=6yqgcsulhh reason=Market prob 0.551 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 21:59:48 [INFO] __main__ - HOLD: market_id=L25IqtN0R9 reason=Market prob 0.496 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 21:59:48 [INFO] __main__ - HOLD: market_id=6E6RlANtOS reason=Market prob 0.552 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 21:59:48 [INFO] __main__ - HOLD: market_id=pzOh0pOuh0 reason=Market prob 0.352 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 21:59:48 [INFO] __main__ - PAPER TRADE: market_id=qRdZltcZOU action=BUY NO outcome=NO amount=20.00 reason=Market prob 0.945 is 0.445 above expected 0.500; buying NO
+2025-11-22 21:59:48 [INFO] __main__ - PAPER TRADE: market_id=gnQtgc926u action=BUY NO outcome=NO amount=20.00 reason=Market prob 0.876 is 0.376 above expected 0.500; buying NO
+2025-11-22 21:59:48 [INFO] __main__ - PAPER TRADE: market_id=8nUCCQhE2O action=BUY NO outcome=NO amount=20.00 reason=Market prob 0.879 is 0.379 above expected 0.500; buying NO
+2025-11-22 21:59:48 [INFO] __main__ - PAPER TRADE: market_id=OUntPL6IQR action=BUY NO outcome=NO amount=20.00 reason=Market prob 0.933 is 0.433 above expected 0.500; buying NO
+2025-11-22 21:59:48 [INFO] __main__ - PAPER TRADE: market_id=OsnqZQO5cd action=BUY YES outcome=YES amount=20.00 reason=Market prob 0.114 is 0.386 below expected 0.500; buying YES
+2025-11-22 21:59:48 [INFO] __main__ - PAPER TRADE: market_id=hEqOUNU6QQ action=BUY NO outcome=NO amount=20.00 reason=Market prob 0.674 is 0.174 above expected 0.500; buying NO
+2025-11-22 21:59:48 [INFO] __main__ - HOLD: market_id=UIACSgzlzt reason=Market prob 0.619 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 21:59:48 [INFO] __main__ - HOLD: market_id=tSRALAPPPq reason=Market prob 0.376 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 21:59:48 [INFO] __main__ - HOLD: market_id=nqyQEgUs88 reason=Market prob 0.568 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 21:59:48 [INFO] __main__ - HOLD: market_id=tSyRnghpAy reason=Market prob 0.474 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 21:59:48 [INFO] __main__ - HOLD: market_id=C6LC8CNS6n reason=Market prob 0.412 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 21:59:48 [INFO] __main__ - PAPER TRADE: market_id=Onz6yusuU5 action=BUY NO outcome=NO amount=20.00 reason=Market prob 0.670 is 0.170 above expected 0.500; buying NO
+2025-11-22 21:59:48 [INFO] __main__ - PAPER TRADE: market_id=uuSgCqLqgE action=BUY NO outcome=NO amount=20.00 reason=Market prob 0.663 is 0.163 above expected 0.500; buying NO
+2025-11-22 21:59:48 [INFO] __main__ - HOLD: market_id=RgyCEgQS5s reason=Market prob 0.353 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 21:59:48 [INFO] __main__ - PAPER TRADE: market_id=zLuAhyAtc0 action=BUY NO outcome=NO amount=20.00 reason=Market prob 0.768 is 0.268 above expected 0.500; buying NO
+2025-11-22 21:59:48 [INFO] __main__ - PAPER TRADE: market_id=OIQ6AphqUc action=BUY NO outcome=NO amount=20.00 reason=Market prob 0.666 is 0.166 above expected 0.500; buying NO
+2025-11-22 21:59:48 [INFO] __main__ - HOLD: market_id=0SsnLdN8Il reason=Market prob 0.601 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 21:59:48 [INFO] __main__ - HOLD: market_id=S9ANzzUhnN reason=Market prob 0.459 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 21:59:48 [INFO] __main__ - PAPER TRADE: market_id=N2SylN5gC9 action=BUY NO outcome=NO amount=20.00 reason=Market prob 0.781 is 0.281 above expected 0.500; buying NO
+2025-11-22 21:59:48 [INFO] __main__ - Main loop cycle complete; sleeping for 299.40 seconds
+2025-11-22 22:00:06 [INFO] __main__ - Received KeyboardInterrupt; shutting down bot gracefully.
+2025-11-22 22:10:22 [WARNING] __main__ - API key is missing or placeholder, but paper_trading=True. Proceeding without authenticated endpoints; no real trades will be sent.
+2025-11-22 22:10:23 [INFO] __main__ - Initialized bot with creator_username=MikhailTal (userId=MFFXxDFFEcQmeX9fwDdxsX9XVIS2), run_interval_seconds=300, strategies=['probability_deviation']
+2025-11-22 22:10:23 [INFO] __main__ - Starting main loop; polling every 300.0 seconds (paper_trading=True) for creator MikhailTal (userId=MFFXxDFFEcQmeX9fwDdxsX9XVIS2)
+2025-11-22 22:10:24 [INFO] __main__ - Fetched 63 active markets for creator MikhailTal
+2025-11-22 22:10:24 [INFO] __main__ - HOLD: market_id=sISgEEphgN reason=Market prob 0.500 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 22:10:24 [INFO] __main__ - HOLD: market_id=pRn0z5tSIE reason=Market prob 0.620 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 22:10:24 [INFO] __main__ - HOLD: market_id=EcQQEQ88l2 reason=Market prob 0.539 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 22:10:24 [INFO] __main__ - HOLD: market_id=h88OcI6l20 reason=Market prob 0.500 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 22:10:24 [INFO] __main__ - HOLD: market_id=5pz2EtShdL reason=Market prob 0.524 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 22:10:24 [INFO] __main__ - HOLD: market_id=yE0uNPyQRy reason=Market prob 0.474 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 22:10:24 [INFO] __main__ - HOLD: market_id=q5EpSlLSZ0 reason=Market prob 0.524 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 22:10:24 [INFO] __main__ - HOLD: market_id=dyPRStQ5uO reason=Market prob 0.458 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 22:10:24 [INFO] __main__ - HOLD: market_id=90tcyC2Pql reason=Market prob 0.541 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 22:10:24 [INFO] __main__ - HOLD: market_id=hRnEAU0A2z reason=Market prob 0.524 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 22:10:24 [INFO] __main__ - HOLD: market_id=IzyhN0qdyd reason=Market prob 0.470 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 22:10:24 [INFO] __main__ - HOLD: market_id=RZ2dS0QQht reason=Market prob 0.639 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 22:10:24 [INFO] __main__ - HOLD: market_id=9QspLsldZO reason=Market prob 0.426 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 22:10:24 [INFO] __main__ - HOLD: market_id=26c95sULuA reason=Market prob 0.566 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 22:10:24 [INFO] __main__ - HOLD: market_id=gScLcIpP29 reason=Market prob 0.570 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 22:10:24 [INFO] __main__ - HOLD: market_id=5ItyEShSUN reason=Market prob 0.569 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 22:10:24 [INFO] __main__ - HOLD: market_id=QgquQC8pud reason=Market prob 0.610 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 22:10:24 [INFO] __main__ - HOLD: market_id=SQE9q8ILQ2 reason=Market prob 0.452 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 22:10:24 [INFO] __main__ - PAPER TRADE: market_id=p6gPR6NS2Q action=BUY YES outcome=YES amount=20.00 reason=Market prob 0.300 is 0.200 below expected 0.500; buying YES
+2025-11-22 22:10:24 [INFO] __main__ - HOLD: market_id=Z5NdL9cp6A reason=Market prob 0.428 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 22:10:24 [INFO] __main__ - PAPER TRADE: market_id=s0COU0gZC0 action=BUY NO outcome=NO amount=20.00 reason=Market prob 0.875 is 0.375 above expected 0.500; buying NO
+2025-11-22 22:10:24 [INFO] __main__ - PAPER TRADE: market_id=258RhQ5ph8 action=BUY NO outcome=NO amount=20.00 reason=Market prob 0.688 is 0.188 above expected 0.500; buying NO
+2025-11-22 22:10:24 [INFO] __main__ - PAPER TRADE: market_id=s9ZhNlPqc8 action=BUY NO outcome=NO amount=20.00 reason=Market prob 0.698 is 0.198 above expected 0.500; buying NO
+2025-11-22 22:10:24 [INFO] __main__ - HOLD: market_id=QcnAsplpAz reason=Market prob 0.368 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 22:10:24 [INFO] __main__ - PAPER TRADE: market_id=66lL9EPn90 action=BUY YES outcome=YES amount=20.00 reason=Market prob 0.349 is 0.151 below expected 0.500; buying YES
+2025-11-22 22:10:24 [INFO] __main__ - HOLD: market_id=zEqy2lAyhE reason=Market prob 0.366 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 22:10:24 [INFO] __main__ - PAPER TRADE: market_id=us5Upzh8qQ action=BUY YES outcome=YES amount=20.00 reason=Market prob 0.226 is 0.274 below expected 0.500; buying YES
+2025-11-22 22:10:24 [INFO] __main__ - HOLD: market_id=N8Iz5uSClR reason=Market prob 0.516 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 22:10:24 [INFO] __main__ - HOLD: market_id=uL0uNt25dC reason=Market prob 0.484 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 22:10:24 [INFO] __main__ - HOLD: market_id=Lz0hnO2lys reason=Market prob 0.457 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 22:10:24 [INFO] __main__ - HOLD: market_id=O6AR0dqQIA reason=Market prob 0.558 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 22:10:24 [INFO] __main__ - HOLD: market_id=0g5d96tQu6 reason=Market prob 0.559 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 22:10:24 [INFO] __main__ - HOLD: market_id=y9CAgsdyLy reason=Market prob 0.402 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 22:10:24 [INFO] __main__ - HOLD: market_id=s2tNI25dgl reason=Market prob 0.574 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 22:10:24 [INFO] __main__ - PAPER TRADE: market_id=LCAnCCZ8y9 action=BUY NO outcome=NO amount=20.00 reason=Market prob 0.652 is 0.152 above expected 0.500; buying NO
+2025-11-22 22:10:24 [INFO] __main__ - HOLD: market_id=6yqgcsulhh reason=Market prob 0.551 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 22:10:24 [INFO] __main__ - HOLD: market_id=L25IqtN0R9 reason=Market prob 0.496 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 22:10:24 [INFO] __main__ - HOLD: market_id=6E6RlANtOS reason=Market prob 0.552 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 22:10:24 [INFO] __main__ - HOLD: market_id=pzOh0pOuh0 reason=Market prob 0.352 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 22:10:24 [INFO] __main__ - PAPER TRADE: market_id=qRdZltcZOU action=BUY NO outcome=NO amount=20.00 reason=Market prob 0.945 is 0.445 above expected 0.500; buying NO
+2025-11-22 22:10:24 [INFO] __main__ - PAPER TRADE: market_id=gnQtgc926u action=BUY NO outcome=NO amount=20.00 reason=Market prob 0.876 is 0.376 above expected 0.500; buying NO
+2025-11-22 22:10:24 [INFO] __main__ - PAPER TRADE: market_id=8nUCCQhE2O action=BUY NO outcome=NO amount=20.00 reason=Market prob 0.879 is 0.379 above expected 0.500; buying NO
+2025-11-22 22:10:24 [INFO] __main__ - PAPER TRADE: market_id=OUntPL6IQR action=BUY NO outcome=NO amount=20.00 reason=Market prob 0.933 is 0.433 above expected 0.500; buying NO
+2025-11-22 22:10:24 [INFO] __main__ - PAPER TRADE: market_id=OsnqZQO5cd action=BUY YES outcome=YES amount=20.00 reason=Market prob 0.114 is 0.386 below expected 0.500; buying YES
+2025-11-22 22:10:24 [INFO] __main__ - PAPER TRADE: market_id=hEqOUNU6QQ action=BUY NO outcome=NO amount=20.00 reason=Market prob 0.674 is 0.174 above expected 0.500; buying NO
+2025-11-22 22:10:24 [INFO] __main__ - HOLD: market_id=UIACSgzlzt reason=Market prob 0.619 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 22:10:24 [INFO] __main__ - HOLD: market_id=tSRALAPPPq reason=Market prob 0.376 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 22:10:24 [INFO] __main__ - HOLD: market_id=nqyQEgUs88 reason=Market prob 0.568 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 22:10:24 [INFO] __main__ - HOLD: market_id=tSyRnghpAy reason=Market prob 0.474 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 22:10:24 [INFO] __main__ - HOLD: market_id=C6LC8CNS6n reason=Market prob 0.412 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 22:10:24 [INFO] __main__ - PAPER TRADE: market_id=Onz6yusuU5 action=BUY NO outcome=NO amount=20.00 reason=Market prob 0.670 is 0.170 above expected 0.500; buying NO
+2025-11-22 22:10:24 [INFO] __main__ - PAPER TRADE: market_id=uuSgCqLqgE action=BUY NO outcome=NO amount=20.00 reason=Market prob 0.663 is 0.163 above expected 0.500; buying NO
+2025-11-22 22:10:24 [INFO] __main__ - HOLD: market_id=RgyCEgQS5s reason=Market prob 0.353 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 22:10:24 [INFO] __main__ - PAPER TRADE: market_id=zLuAhyAtc0 action=BUY NO outcome=NO amount=20.00 reason=Market prob 0.768 is 0.268 above expected 0.500; buying NO
+2025-11-22 22:10:24 [INFO] __main__ - PAPER TRADE: market_id=OIQ6AphqUc action=BUY NO outcome=NO amount=20.00 reason=Market prob 0.666 is 0.166 above expected 0.500; buying NO
+2025-11-22 22:10:24 [INFO] __main__ - HOLD: market_id=0SsnLdN8Il reason=Market prob 0.601 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 22:10:24 [INFO] __main__ - HOLD: market_id=S9ANzzUhnN reason=Market prob 0.459 is within edge threshold 0.150 of expected 0.500; holding
+2025-11-22 22:10:24 [INFO] __main__ - PAPER TRADE: market_id=N2SylN5gC9 action=BUY NO outcome=NO amount=20.00 reason=Market prob 0.781 is 0.281 above expected 0.500; buying NO
+2025-11-22 22:10:24 [INFO] __main__ - Main loop cycle complete; sleeping for 299.29 seconds
+2025-11-22 22:10:39 [INFO] __main__ - Received KeyboardInterrupt; shutting down bot gracefully.
+2025-11-22 23:05:01 [WARNING] __main__ - API key is missing or placeholder, but paper_trading=True. Proceeding without authenticated endpoints; no real trades will be sent.
+2025-11-22 23:05:03 [INFO] __main__ - Initialized bot 'YOUR_BOT_NAME' with creator_username=MikhailTal (userId=MFFXxDFFEcQmeX9fwDdxsX9XVIS2), run_interval_seconds=300, strategies=['probability_deviation', 'momentum', 'volatility']
+2025-11-22 23:05:03 [INFO] __main__ - Starting main loop for bot 'YOUR_BOT_NAME'; polling every 300.0 seconds (paper_trading=True) for creator MikhailTal (userId=MFFXxDFFEcQmeX9fwDdxsX9XVIS2)
+2025-11-22 23:05:04 [INFO] __main__ - Fetched 63 active markets for creator MikhailTal
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] HOLD: market_id=sISgEEphgN strategy=ensemble reason=All strategies chose HOLD; ensemble holding
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] HOLD: market_id=pRn0z5tSIE strategy=ensemble reason=All strategies chose HOLD; ensemble holding
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] HOLD: market_id=EcQQEQ88l2 strategy=ensemble reason=All strategies chose HOLD; ensemble holding
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] HOLD: market_id=h88OcI6l20 strategy=ensemble reason=All strategies chose HOLD; ensemble holding
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] HOLD: market_id=5pz2EtShdL strategy=ensemble reason=All strategies chose HOLD; ensemble holding
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] HOLD: market_id=yE0uNPyQRy strategy=ensemble reason=All strategies chose HOLD; ensemble holding
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] HOLD: market_id=q5EpSlLSZ0 strategy=ensemble reason=All strategies chose HOLD; ensemble holding
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] HOLD: market_id=dyPRStQ5uO strategy=ensemble reason=All strategies chose HOLD; ensemble holding
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] HOLD: market_id=90tcyC2Pql strategy=ensemble reason=All strategies chose HOLD; ensemble holding
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] HOLD: market_id=hRnEAU0A2z strategy=ensemble reason=All strategies chose HOLD; ensemble holding
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] HOLD: market_id=IzyhN0qdyd strategy=ensemble reason=All strategies chose HOLD; ensemble holding
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] HOLD: market_id=RZ2dS0QQht strategy=ensemble reason=All strategies chose HOLD; ensemble holding
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] HOLD: market_id=9QspLsldZO strategy=ensemble reason=All strategies chose HOLD; ensemble holding
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] HOLD: market_id=26c95sULuA strategy=ensemble reason=All strategies chose HOLD; ensemble holding
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] HOLD: market_id=gScLcIpP29 strategy=ensemble reason=All strategies chose HOLD; ensemble holding
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] HOLD: market_id=5ItyEShSUN strategy=ensemble reason=All strategies chose HOLD; ensemble holding
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] HOLD: market_id=QgquQC8pud strategy=ensemble reason=All strategies chose HOLD; ensemble holding
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] HOLD: market_id=SQE9q8ILQ2 strategy=ensemble reason=All strategies chose HOLD; ensemble holding
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] PAPER TRADE: market_id=p6gPR6NS2Q strategy=ensemble action=BUY YES outcome=YES amount=20.00 reason=Ensemble chose BUY YES (yes_votes=1, no_votes=0); strategy votes: probability_deviation=BUY YES, momentum=HOLD, volatility=HOLD
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] HOLD: market_id=Z5NdL9cp6A strategy=ensemble reason=All strategies chose HOLD; ensemble holding
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] PAPER TRADE: market_id=s0COU0gZC0 strategy=ensemble action=BUY NO outcome=NO amount=20.00 reason=Ensemble chose BUY NO (yes_votes=0, no_votes=1); strategy votes: probability_deviation=BUY NO, momentum=HOLD, volatility=HOLD
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] PAPER TRADE: market_id=258RhQ5ph8 strategy=ensemble action=BUY NO outcome=NO amount=20.00 reason=Ensemble chose BUY NO (yes_votes=0, no_votes=1); strategy votes: probability_deviation=BUY NO, momentum=HOLD, volatility=HOLD
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] PAPER TRADE: market_id=s9ZhNlPqc8 strategy=ensemble action=BUY NO outcome=NO amount=20.00 reason=Ensemble chose BUY NO (yes_votes=0, no_votes=1); strategy votes: probability_deviation=BUY NO, momentum=HOLD, volatility=HOLD
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] HOLD: market_id=QcnAsplpAz strategy=ensemble reason=All strategies chose HOLD; ensemble holding
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] PAPER TRADE: market_id=66lL9EPn90 strategy=ensemble action=BUY YES outcome=YES amount=20.00 reason=Ensemble chose BUY YES (yes_votes=1, no_votes=0); strategy votes: probability_deviation=BUY YES, momentum=HOLD, volatility=HOLD
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] HOLD: market_id=zEqy2lAyhE strategy=ensemble reason=All strategies chose HOLD; ensemble holding
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] PAPER TRADE: market_id=us5Upzh8qQ strategy=ensemble action=BUY YES outcome=YES amount=20.00 reason=Ensemble chose BUY YES (yes_votes=1, no_votes=0); strategy votes: probability_deviation=BUY YES, momentum=HOLD, volatility=HOLD
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] HOLD: market_id=N8Iz5uSClR strategy=ensemble reason=All strategies chose HOLD; ensemble holding
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] HOLD: market_id=uL0uNt25dC strategy=ensemble reason=All strategies chose HOLD; ensemble holding
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] HOLD: market_id=Lz0hnO2lys strategy=ensemble reason=All strategies chose HOLD; ensemble holding
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] HOLD: market_id=O6AR0dqQIA strategy=ensemble reason=All strategies chose HOLD; ensemble holding
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] HOLD: market_id=0g5d96tQu6 strategy=ensemble reason=All strategies chose HOLD; ensemble holding
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] HOLD: market_id=y9CAgsdyLy strategy=ensemble reason=All strategies chose HOLD; ensemble holding
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] HOLD: market_id=s2tNI25dgl strategy=ensemble reason=All strategies chose HOLD; ensemble holding
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] PAPER TRADE: market_id=LCAnCCZ8y9 strategy=ensemble action=BUY NO outcome=NO amount=20.00 reason=Ensemble chose BUY NO (yes_votes=0, no_votes=1); strategy votes: probability_deviation=BUY NO, momentum=HOLD, volatility=HOLD
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] HOLD: market_id=6yqgcsulhh strategy=ensemble reason=All strategies chose HOLD; ensemble holding
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] HOLD: market_id=L25IqtN0R9 strategy=ensemble reason=All strategies chose HOLD; ensemble holding
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] HOLD: market_id=6E6RlANtOS strategy=ensemble reason=All strategies chose HOLD; ensemble holding
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] HOLD: market_id=pzOh0pOuh0 strategy=ensemble reason=All strategies chose HOLD; ensemble holding
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] PAPER TRADE: market_id=qRdZltcZOU strategy=ensemble action=BUY NO outcome=NO amount=20.00 reason=Ensemble chose BUY NO (yes_votes=0, no_votes=1); strategy votes: probability_deviation=BUY NO, momentum=HOLD, volatility=HOLD
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] PAPER TRADE: market_id=gnQtgc926u strategy=ensemble action=BUY NO outcome=NO amount=20.00 reason=Ensemble chose BUY NO (yes_votes=0, no_votes=1); strategy votes: probability_deviation=BUY NO, momentum=HOLD, volatility=HOLD
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] PAPER TRADE: market_id=8nUCCQhE2O strategy=ensemble action=BUY NO outcome=NO amount=20.00 reason=Ensemble chose BUY NO (yes_votes=0, no_votes=1); strategy votes: probability_deviation=BUY NO, momentum=HOLD, volatility=HOLD
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] PAPER TRADE: market_id=OUntPL6IQR strategy=ensemble action=BUY NO outcome=NO amount=20.00 reason=Ensemble chose BUY NO (yes_votes=0, no_votes=1); strategy votes: probability_deviation=BUY NO, momentum=HOLD, volatility=HOLD
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] PAPER TRADE: market_id=OsnqZQO5cd strategy=ensemble action=BUY YES outcome=YES amount=20.00 reason=Ensemble chose BUY YES (yes_votes=1, no_votes=0); strategy votes: probability_deviation=BUY YES, momentum=HOLD, volatility=HOLD
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] PAPER TRADE: market_id=hEqOUNU6QQ strategy=ensemble action=BUY NO outcome=NO amount=20.00 reason=Ensemble chose BUY NO (yes_votes=0, no_votes=1); strategy votes: probability_deviation=BUY NO, momentum=HOLD, volatility=HOLD
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] HOLD: market_id=UIACSgzlzt strategy=ensemble reason=All strategies chose HOLD; ensemble holding
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] HOLD: market_id=tSRALAPPPq strategy=ensemble reason=All strategies chose HOLD; ensemble holding
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] HOLD: market_id=nqyQEgUs88 strategy=ensemble reason=All strategies chose HOLD; ensemble holding
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] HOLD: market_id=tSyRnghpAy strategy=ensemble reason=All strategies chose HOLD; ensemble holding
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] HOLD: market_id=C6LC8CNS6n strategy=ensemble reason=All strategies chose HOLD; ensemble holding
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] PAPER TRADE: market_id=Onz6yusuU5 strategy=ensemble action=BUY NO outcome=NO amount=20.00 reason=Ensemble chose BUY NO (yes_votes=0, no_votes=1); strategy votes: probability_deviation=BUY NO, momentum=HOLD, volatility=HOLD
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] PAPER TRADE: market_id=uuSgCqLqgE strategy=ensemble action=BUY NO outcome=NO amount=20.00 reason=Ensemble chose BUY NO (yes_votes=0, no_votes=1); strategy votes: probability_deviation=BUY NO, momentum=HOLD, volatility=HOLD
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] HOLD: market_id=RgyCEgQS5s strategy=ensemble reason=All strategies chose HOLD; ensemble holding
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] PAPER TRADE: market_id=zLuAhyAtc0 strategy=ensemble action=BUY NO outcome=NO amount=20.00 reason=Ensemble chose BUY NO (yes_votes=0, no_votes=1); strategy votes: probability_deviation=BUY NO, momentum=HOLD, volatility=HOLD
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] PAPER TRADE: market_id=OIQ6AphqUc strategy=ensemble action=BUY NO outcome=NO amount=20.00 reason=Ensemble chose BUY NO (yes_votes=0, no_votes=1); strategy votes: probability_deviation=BUY NO, momentum=HOLD, volatility=HOLD
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] HOLD: market_id=0SsnLdN8Il strategy=ensemble reason=All strategies chose HOLD; ensemble holding
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] HOLD: market_id=S9ANzzUhnN strategy=ensemble reason=All strategies chose HOLD; ensemble holding
+2025-11-22 23:05:04 [INFO] __main__ - [Bot: YOUR_BOT_NAME] PAPER TRADE: market_id=N2SylN5gC9 strategy=ensemble action=BUY NO outcome=NO amount=20.00 reason=Ensemble chose BUY NO (yes_votes=0, no_votes=1); strategy votes: probability_deviation=BUY NO, momentum=HOLD, volatility=HOLD
+2025-11-22 23:05:04 [INFO] __main__ - Main loop cycle complete; sleeping for 299.37 seconds
